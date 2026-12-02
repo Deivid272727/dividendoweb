@@ -378,7 +378,7 @@ body.dark .btn-accion-editar:hover,body.dark .btn-accion-salir:hover {background
 
             <div class="text header-text">
                 <span class="name">Dividendo</span>
-                <span class="profession">Cuidemos nuestros parques</span>
+                <span class="profession">¿Que queremos hacer?</span>
             </div>
         </div>
 

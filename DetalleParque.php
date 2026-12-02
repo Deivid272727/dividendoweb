@@ -500,48 +500,29 @@ try {
 /* NECESIDADES DEL PARQUE */
 
 .necesidad-parque {
-    background: #e8f7ee;
-    border: 1px solid #c5e7d2;
-    border-left: 5px solid #168454;
-    border-radius: 12px;
-    padding: 22px;
-    margin: 25px 0;
+    margin: 20px 0;
+    padding: 0;
+    background: transparent;
+    border: none;
     overflow-wrap: anywhere;
 }
 
 .detalle-parque-contenedor .necesidad-parque h3 {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    font-size: 19px;
-    margin-bottom: 12px;
-    color: #168454 !important;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: var(--text-color) !important;
 }
 
 .necesidad-parque h3 i {
-    font-size: 25px;
+    font-size: 20px;
+    margin-right: 5px;
 }
 
 .detalle-parque-contenedor .necesidad-parque p {
-    color: #345444 !important;
-    font-size: 15px;
-    line-height: 1.8;
-}
-
-/* MODO OSCURO */
-
-body.dark .necesidad-parque {
-    background: #192d24;
-    border-color: #315b43;
-    border-left-color: #00e676;
-}
-
-body.dark .detalle-parque-contenedor .necesidad-parque h3 {
-    color: #00e676 !important;
-}
-
-body.dark .detalle-parque-contenedor .necesidad-parque p {
-    color: #d1e7d9 !important;
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--text-color) !important;
 }
         </style>
     </head>
