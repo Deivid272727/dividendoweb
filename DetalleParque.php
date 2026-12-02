@@ -38,6 +38,11 @@ try {
 // Datos provenientes de Firebase
 $nombre = $parque['nombre'] ?? 'Parque sin nombre';
 $descripcion = $parque['descripcion'] ?? '';
+$necesidad = trim((string)($parque['necesidad'] ?? ''));
+
+if ($necesidad === '') {
+    $necesidad = 'Necesidades pendientes de evaluación.';
+}
 $ubicacion = $parque['ubicacion'] ?? '';
 
 
@@ -492,6 +497,52 @@ try {
 .alerta-comentario p {
     margin: 8px 0 0;
 }
+/* NECESIDADES DEL PARQUE */
+
+.necesidad-parque {
+    background: #e8f7ee;
+    border: 1px solid #c5e7d2;
+    border-left: 5px solid #168454;
+    border-radius: 12px;
+    padding: 22px;
+    margin: 25px 0;
+    overflow-wrap: anywhere;
+}
+
+.detalle-parque-contenedor .necesidad-parque h3 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 19px;
+    margin-bottom: 12px;
+    color: #168454 !important;
+}
+
+.necesidad-parque h3 i {
+    font-size: 25px;
+}
+
+.detalle-parque-contenedor .necesidad-parque p {
+    color: #345444 !important;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* MODO OSCURO */
+
+body.dark .necesidad-parque {
+    background: #192d24;
+    border-color: #315b43;
+    border-left-color: #00e676;
+}
+
+body.dark .detalle-parque-contenedor .necesidad-parque h3 {
+    color: #00e676 !important;
+}
+
+body.dark .detalle-parque-contenedor .necesidad-parque p {
+    color: #d1e7d9 !important;
+}
         </style>
     </head>
 
@@ -505,8 +556,8 @@ try {
                 </span>
 
                 <div class="text header-text">
-                    <span class="name">Y esta mafudada?</span>
-                    <span class="profession">No se bro</span>
+                    <span class="name">Dividendo</span>
+                    <span class="profession">¿Que quieres hacer?</span>
                 </div>
             </div>
 
@@ -635,6 +686,22 @@ try {
             <p class="info-adicional">
                 <?php echo htmlspecialchars($descripcion, ENT_QUOTES, 'UTF-8'); ?>
             </p>
+            <div class="necesidad-parque">
+
+    <h3>
+        <i class="bx bx-clipboard"></i>
+        ¿Qué necesita este parque?
+    </h3>
+
+    <p>
+        <?= nl2br(htmlspecialchars(
+            $necesidad,
+            ENT_QUOTES,
+            'UTF-8'
+        )) ?>
+    </p>
+
+</div>
 
             
 <p>

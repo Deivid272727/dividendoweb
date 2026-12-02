@@ -65,6 +65,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST'
     $nombre = trim($_POST['nombre'] ?? '');
     $municipio = trim($_POST['municipio'] ?? '');
     $descripcion = trim($_POST['descripcion'] ?? '');
+    $necesidad = trim($_POST['necesidad'] ?? '');
     $ubicacion = trim($_POST['ubicacion'] ?? '');
 
 
@@ -157,6 +158,8 @@ $municipiosPermitidos = [
         $nombre === '' ||
         mb_strlen($nombre) > 120 ||
         $descripcion === '' ||
+        $necesidad === '' ||
+mb_strlen($necesidad) > 1000 ||
         $ubicacion === '' ||
         !in_array($municipio, $municipiosPermitidos, true) ||
         $meta === false ||
@@ -213,6 +216,7 @@ $municipiosPermitidos = [
             'nombre' => $nombre,
             'municipio' => $municipio,
             'descripcion' => $descripcion,
+            'necesidad' => $necesidad,
             'ubicacion' => $ubicacion,
             'imagenUrl' => $imagenUrl,
             'mapsUrl' => $mapsUrl,
@@ -425,6 +429,20 @@ $municipiosPermitidos = [
         <label>Descripción</label>
         <textarea name="descripcion" rows="4" required></textarea>
     </div>
+    <div class="grupo">
+    <label for="necesidad">
+        ¿Qué necesita este parque?
+    </label>
+
+    <textarea
+        name="necesidad"
+        id="necesidad"
+        rows="4"
+        maxlength="1000"
+        placeholder="Ej. Limpieza general, mantenimiento de áreas verdes, reparación de bancas..."
+        required
+    ></textarea>
+</div>
 
     <div class="grupo">
         <label>Ubicación</label>

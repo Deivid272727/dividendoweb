@@ -156,6 +156,20 @@ function escapar($valor): string {
             </div>
 
             <div class="grupo">
+    <label for="necesidad">
+        ¿Qué necesita este parque?
+    </label>
+
+    <textarea
+        name="necesidad"
+        id="necesidad"
+        rows="4"
+        maxlength="1000"
+        placeholder="Describe las necesidades actuales del parque..."
+        required
+    ><?= escapar($parque['necesidad'] ?? '') ?></textarea>
+</div>
+            <div class="grupo">
                 <label>Ubicación</label>
                 <input
                     type="text"
