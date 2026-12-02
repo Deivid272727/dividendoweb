@@ -37,6 +37,7 @@ $id = datoTexto('id');
 $nombre = datoTexto('nombre');
 $municipio = datoTexto('municipio');
 $descripcion = datoTexto('descripcion');
+$necesidad = datoTexto('necesidad');
 $ubicacion = datoTexto('ubicacion');
 $mapsUrl = datoTexto('mapsUrl');
 
@@ -53,12 +54,15 @@ if (
 }
 
 // Validar campos
+// Validar campos
 if (
     $nombre === '' ||
     mb_strlen($nombre) > 120 ||
     $municipio === '' ||
     mb_strlen($municipio) > 100 ||
     $descripcion === '' ||
+    $necesidad === '' ||
+    mb_strlen($necesidad) > 1000 ||
     $ubicacion === '' ||
     $meta === false ||
     !is_finite($meta) ||
@@ -160,14 +164,16 @@ try {
     }
 
     // Datos que siempre se actualizarán
-    $datosActualizados = [
-        'nombre' => $nombre,
-        'municipio' => $municipio,
-        'descripcion' => $descripcion,
-        'ubicacion' => $ubicacion,
-        'mapsUrl' => $mapsUrl,
-        'metaDonaciones' => (float)$meta
-    ];
+    // Datos que siempre se actualizarán
+$datosActualizados = [
+    'nombre' => $nombre,
+    'municipio' => $municipio,
+    'descripcion' => $descripcion,
+    'necesidad' => $necesidad,
+    'ubicacion' => $ubicacion,
+    'mapsUrl' => $mapsUrl,
+    'metaDonaciones' => (float)$meta
+];
 
     // Solo subir a Cloudinary si hay una imagen nueva
     if ($nuevaImagen) {
