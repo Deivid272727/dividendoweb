@@ -488,7 +488,6 @@ body.dark .btn-accion-editar:hover,body.dark .btn-accion-salir:hover {background
 
     <section class="hero">
         <div class="hero-box">
-            <span class="inicio-etiqueta">TECNOLOGÍA Y MEDIO AMBIENTE</span>
             <h1>Dividendo</h1>
             <p>Pequeñas acciones, grandes cambios.</p>
             <p class="hero-desc">Una iniciativa para impulsar el reciclaje y recuperar los espacios públicos de Nuevo León.</p>
