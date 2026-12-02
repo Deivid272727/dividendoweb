@@ -156,7 +156,7 @@ $cuadro2 = 'uploads/default_game.png';
                 </li>
                 <li class="nav-link">
                     <a href="Profile.php">
-                        <i class="bx bx-home-alt icon"></i>
+                            <i class="bx bx-user icon"></i>
                         <span class="text nav-text">Perfil</span>
                     </a>
                 </li>

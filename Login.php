@@ -12,7 +12,7 @@ if (!empty($_SESSION['user_id'])) {
 <html lang = "es">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="EI=edge">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <!--<script src="https://accounts.google.com/gsi/client" async defer></script> -->
 
 <!--================ CSS =============-->
@@ -27,6 +27,7 @@ if (!empty($_SESSION['user_id'])) {
 
 <title> Dividendo la venganza</title>
 </head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <body>
 
  
@@ -134,11 +135,12 @@ if (!empty($_SESSION['user_id'])) {
     <form id="firebase-register-form">
         <h1>Crear una cuenta</h1>
         <div class="social-icons">
-
-    <div id="g_id_onload"
-         data-client_id="1088139853006-cdps7llshndaa283unf04bt3nhq5a1pu.apps.googleusercontent.com"
-         data-callback="handleCredentialResponse">
-    </div>
+    <button type="button" class="google-btn">
+        <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg"
+             alt="Google">
+        Registrarse con Google
+    </button>
+</div>
 
     <div class="g_id_signin"
          data-type="standard"
@@ -171,8 +173,12 @@ if (!empty($_SESSION['user_id'])) {
     <form id="firebase-login-form">
         <h1>Inicio de sesión</h1>
         <div class="social-icons">
-            <a href="#" class="icon"><i class="fa-brands fa-google.plus-g"></i></a>
-        </div>
+    <button type="button" class="google-btn">
+        <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg"
+             alt="Google">
+        Continuar con Google
+    </button>
+</div>
         <!--<span>or use your email password</span> -->
         
         <input type="email" name="email" placeholder="Email" required>

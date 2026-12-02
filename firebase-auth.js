@@ -9,7 +9,9 @@ import {
 import {
     signInWithEmailAndPassword,
     createUserWithEmailAndPassword,
-    updateProfile
+    updateProfile,
+    GoogleAuthProvider,
+    signInWithPopup
 } from "https://www.gstatic.com/firebasejs/12.6.0/firebase-auth.js";
 
 console.log("Firebase Authentication cargado correctamente");
@@ -163,3 +165,84 @@ console.log("Perfil guardado en Realtime Database");
         }
     });
 }
+// ===== INICIO DE SESIÓN CON GOOGLE =====
+
+const googleProvider = new GoogleAuthProvider();
+
+googleProvider.setCustomParameters({
+    prompt: "select_account"
+});
+
+const googleButtons = document.querySelectorAll(".google-btn");
+
+googleButtons.forEach(button => {
+
+    button.addEventListener("click", async () => {
+
+        const formulario = button.closest("form");
+        const privacidad = formulario?.querySelector('[name="privacidad"]');
+
+        if (privacidad && !privacidad.checked) {
+            alert("Debes aceptar el aviso de privacidad.");
+            return;
+        }
+
+        googleButtons.forEach(btn => btn.disabled = true);
+
+        try {
+
+            const resultado = await signInWithPopup(
+                auth,
+                googleProvider
+            );
+
+            const idToken = await resultado.user.getIdToken();
+
+            const respuesta = await fetch("firebase-session.php", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                credentials: "same-origin",
+                body: JSON.stringify({
+                    idToken: idToken
+                })
+            });
+
+            const datos = await respuesta.json();
+
+            if (!respuesta.ok || !datos.success) {
+                throw new Error(
+                    datos.message || "No se pudo crear la sesión."
+                );
+            }
+
+            window.location.href = "index.php";
+
+        } catch (error) {
+
+            console.error("Error de Google:", error);
+
+            if (error.code === "auth/popup-closed-by-user") {
+                return;
+            }
+
+            if (error.code === "auth/unauthorized-domain") {
+                alert("El dominio no está autorizado en Firebase.");
+            } else if (
+                error.code === "auth/account-exists-with-different-credential"
+            ) {
+                alert("Ya existe una cuenta con este correo. Inicia sesión con tu método habitual.");
+            } else {
+                alert("No se pudo iniciar sesión con Google.");
+            }
+
+        } finally {
+
+            googleButtons.forEach(btn => btn.disabled = false);
+
+        }
+
+    });
+
+});
