@@ -75,6 +75,11 @@ if (
 
 <body>
 
+<script>
+    if (localStorage.getItem("mode") === "dark") {
+        document.body.classList.add("dark");
+    }
+</script>
 <div class="payment-container">
 
 <?php if ($donacionExitosa): ?>
@@ -677,5 +682,6 @@ Swal.fire({
 </script>
 
 <?php endif; ?>
+<script src="script.js"></script>
 </body>
 </html>

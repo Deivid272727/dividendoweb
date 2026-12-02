@@ -228,7 +228,11 @@ $movimientosRecientes = array_slice($movimientos, 0, 10);
 </head>
 
 <body>
-
+<script>
+    if (localStorage.getItem("mode") === "dark") {
+        document.body.classList.add("dark");
+    }
+</script>
 <main class="dashboard">
 
     <header class="encabezado">
@@ -468,6 +472,6 @@ $movimientosRecientes = array_slice($movimientos, 0, 10);
     </section>
 
 </main>
-
+<script src="script.js"></script>
 </body>
 </html>
