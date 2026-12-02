@@ -488,17 +488,16 @@ body.dark .btn-accion-editar:hover,body.dark .btn-accion-salir:hover {background
 
     <section class="hero">
         <div class="hero-box">
-            <span class="inicio-etiqueta">TECNOLOGÍA Y MEDIO AMBIENTE</span>
             <h1>Dividendo</h1>
             <p>Pequeñas acciones, grandes cambios.</p>
             <p class="hero-desc">Una iniciativa para impulsar el reciclaje y recuperar los espacios públicos de Nuevo León.</p>
-            <a class="inicio-btn" href="Parques.php">Explorar parques <i class="bx bx-right-arrow-alt"></i></a>
+            <a class="inicio-btn" href="Parques.php">Explorar parques:] <i class="bx bx-right-arrow-alt"></i></a>
         </div>
     </section>
     <section class="inicio-seccion">
         <span class="inicio-etiqueta">NUESTRO PROYECTO</span>
         <h2>¿Qué es Dividendo?</h2>
-        <p>Dividendo es un proyecto académico que busca fomentar la participación ciudadana y el cuidado ambiental mediante la instalación de contenedores de reciclaje en parques de Nuevo León.</p>
+        <p>Dividendo es un proyecto académico que busca fomentar la participación ciudadana y el cuidado ambiental mediante la instalación de contenedores de reciclaje, mantenimiento o una limpieza en parques de Nuevo León.</p>
         <p>La acumulación de residuos afecta la limpieza y el aprovechamiento de los espacios públicos. Nuestra propuesta combina tecnología y conciencia ambiental para contribuir a resolver esta problemática.</p>
         <div class="inicio-grid">
             <article><i class="bx bx-target-lock"></i><h3>Misión</h3><p>Promover el reciclaje y la participación ciudadana mediante herramientas digitales accesibles.</p></article>
@@ -512,7 +511,7 @@ body.dark .btn-accion-editar:hover,body.dark .btn-accion-salir:hover {background
             <article><i class="bx bx-heart"></i><h3>02. Participa</h3><p>Realiza una donación de demostración para apoyar una meta.</p></article>
             <article><i class="bx bx-bar-chart-alt-2"></i><h3>03. Consulta</h3><p>Visualiza el progreso de recaudación de cada parque.</p></article>
         </div>
-        <p class="inicio-nota">Demostración académica: las donaciones son simuladas y no generan cobros reales.</p>
+        <p class="inicio-nota">Demostración académica: todas las donaciones son simuladas y no generan cobros reales.</p>
         <a class="inicio-btn" href="Parques.php">Conocer los parques</a>
     </section>
     <section class="inicio-seccion">
@@ -528,13 +527,10 @@ body.dark .btn-accion-editar:hover,body.dark .btn-accion-salir:hover {background
         <img loading="lazy" src="https://i.pinimg.com/1200x/fa/56/1e/fa561e8451f2a6452bbc68c8248bf49e.jpg" alt="ODS 13: Acción por el clima">
         <div class="ods-info"><h2>ODS 12. Producción y consumo responsables</h2>
         <p>En Dividendo buscamos promover el manejo responsable de los residuos mediante la tecnología y la participación ciudadana.
-Nuestro proyecto se alinea con la meta 12.5 de la Agenda 2030, impulsando el reciclaje mediante una plataforma digital que busca facilitar la instalación de contenedores en parques de Nuevo León.
-De esta manera, fomentamos una cultura de responsabilidad ambiental y contribuimos a la conservación de nuestros espacios públicos.</p><a href="https://www.pactomundial.org/ods/13-accion-por-el-clima/">Conocer el ODS 13</a></div>
+Nuestro proyecto se alinea con la meta 12 de la Agenda 2030, impulsando el reciclaje mediante una plataforma digital que busca facilitar la instalación de contenedores en parques de Nuevo León.
+De esta manera, fomentamos una cultura de responsabilidad ambiental y contribuimos a la conservación de nuestros espacios públicos.</p>
+<a href="https://sdgs.un.org/goals/goal12">Conocer la ODS 12</a></div>
     </section>
-    <a href="https://sdgs.un.org/goals/goal12"
-   target="_blank" rel="noopener">
-    Más sobre la ODS 12
-</a>
     <footer class="inicio-footer">Dividendo 2026 · Proyecto académico · Nuevo León, México</footer>
 </section>
 
